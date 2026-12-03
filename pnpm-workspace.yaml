@@ -15,26 +15,26 @@ allowBuilds:
   vue-demi: true
 
 catalog:
-  '@favorodera/eslint-config': ^3.6.0
+  '@favorodera/eslint-config': ^3.6.1
   '@nuxt/eslint': ^1.17.0
-  '@nuxt/fonts': ^1.2.0
+  '@nuxt/fonts': ^1.2.2
   '@nuxt/image': ^2.2.1
   '@nuxtjs/color-mode': ^4.1.0
-  '@nuxtjs/seo': ^6.0.1
+  '@nuxtjs/seo': ^6.1.0
   '@tailwindcss/vite': ^4.3.5
-  '@takumi-rs/core': ^2.20.0
-  '@types/node': ^26.6.6
+  '@takumi-rs/core': ^2.22.1
+  '@types/node': ^26.6.11
   '@vercel/analytics': ^2.0.1
-  'eslint': ^10.15.0
-  'nuxt': ^4.6.4
-  'nuxt-schema-org': ^7.0.1
+  'eslint': ^10.16.0
+  'nuxt': ^4.7.0
+  'nuxt-schema-org': ^7.1.2
   nuxtseo-devtools-host: ^1.0.3
   'nuxtseo-layer-devtools': ^6.0.2
-  'reka-ui': ^2.11.0
-  tailwind-variants: ^4.0.2
+  'reka-ui': ^2.12.0
+  tailwind-variants: ^4.1.0
   'tailwindcss': ^4.3.5
   'typescript': ^6.0.3
-  'vue': ^3.5.45
+  'vue': ^3.5.46
   'vue-tsc': ^3.3.14
 
 catalogPrune: true
