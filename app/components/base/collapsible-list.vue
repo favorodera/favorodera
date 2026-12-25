@@ -8,12 +8,8 @@ const props = withDefaults(defineProps<{
   limit: 3,
 })
 
-const visibleItems = computed(() => {
-  return props.items.slice(0, props.limit)
-})
-const hiddenItems = computed(() => {
-  return props.items.slice(props.limit)
-})
+const visibleItems = computed(() => props.items.slice(0, props.limit))
+const hiddenItems = computed(() => props.items.slice(props.limit))
 </script>
 
 <template>
