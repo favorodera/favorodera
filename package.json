@@ -26,6 +26,7 @@
     "@takumi-rs/core": "catalog:",
     "nuxt": "catalog:",
     "nuxt-schema-org": "catalog:",
+    "nuxt-site-config": "catalog:",
     "reka-ui": "catalog:",
     "tailwind-variants": "catalog:",
     "vue": "catalog:"

@@ -4,22 +4,16 @@ import { profile } from '~/data/profile'
 import { socials } from '~/data/socials'
 
 const contactLinks: InlineLink[] = [
-  ...socials.map(({ label, url }) => {
-    return { href: url, label }
-  }),
+  ...socials.map(({ label, url }) => ({ href: url, label })),
   { href: `mailto:${profile.email}`, label: 'send me an email' },
 ]
 
-const linksByLabel = new Map(contactLinks.map((link) => {
-  return [link.label, link]
-}))
+const linksByLabel = new Map(contactLinks.map((link) => [ link.label, link ]))
 
 const contactParagraph: InlineSegment[] = [
   'You can find me on ',
   ...new Intl.ListFormat('en-GB', { style: 'long', type: 'disjunction' })
-    .formatToParts(contactLinks.map((link) => {
-      return link.label
-    }))
+    .formatToParts(contactLinks.map((link) => link.label))
     .map((part) => {
       if (part.type === 'element') {
         return linksByLabel.get(part.value) ?? part.value
@@ -30,7 +24,7 @@ const contactParagraph: InlineSegment[] = [
   '.',
 ]
 
-const paragraphs: InlineSegment[][] = [...intro, contactParagraph]
+const paragraphs: InlineSegment[][] = [ ...intro, contactParagraph ]
 
 function isWebLink(href: string) {
   return href.startsWith('https')

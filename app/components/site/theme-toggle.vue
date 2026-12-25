@@ -1,13 +1,9 @@
 <script setup lang="ts">
 const colorMode = useColorMode()
 
-const isDark = computed(() => {
-  return colorMode.value === 'dark'
-})
+const isDark = computed(() => colorMode.value === 'dark')
 
-const label = computed(() => {
-  return (isDark.value ? 'Switch to light theme' : 'Switch to dark theme')
-})
+const label = computed(() => (isDark.value ? 'Switch to light theme' : 'Switch to dark theme'))
 
 function toggleTheme() {
   colorMode.preference = isDark.value ? 'light' : 'dark'

@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     classSuffix: '',
   },
   compatibilityDate: '2026-06-21',
-  css: ['~/assets/tailwind.css'],
+  css: [ '~/assets/tailwind.css' ],
   devtools: { enabled: true },
   eslint: {
     config: {
@@ -32,7 +32,7 @@ export default defineNuxtConfig({
     },
   },
   fonts: {
-    families: [{ global: true, name: 'Outfit', weights: ['400 ', ' 500', '600'] }],
+    families: [ { global: true, name: 'Outfit', weights: [ '400 ', ' 500', '600' ] } ],
   },
   modules: [
     '@nuxt/fonts',
@@ -80,9 +80,7 @@ export default defineNuxtConfig({
       jobTitle: profile.role,
       knowsAbout: seo.knowsAbout,
       name: profile.name,
-      sameAs: socials.map((social) => {
-        return social.url
-      }),
+      sameAs: socials.map((social) => social.url),
       url: seo.url,
     }),
   },
@@ -97,6 +95,6 @@ export default defineNuxtConfig({
     zeroRuntime: true,
   },
   vite: {
-    plugins: [tailwindcss()],
+    plugins: [ tailwindcss() ],
   },
 })
