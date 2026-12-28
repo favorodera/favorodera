@@ -7,7 +7,7 @@ on:
   pull_request: {}
 
 permissions:
-  statuses: write
+  contents: read
 
 jobs:
   checks:
@@ -39,8 +39,3 @@ jobs:
 
       - name: Build
         run: pnpm build
-
-      - name: Notify Vercel
-        uses: vercel/repository-dispatch/actions/status@v1
-        with:
-          name: CI Checks
