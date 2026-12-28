@@ -1,6 +1,10 @@
 name: CI
 
-on: [push, pull_request]
+# One run per commit: a branch runs only through its pull request.
+on:
+  push:
+    branches: [main]
+  pull_request: {}
 
 permissions:
   statuses: write
