@@ -35,9 +35,6 @@
 
   /* eslint-disable-next-line cssicorn/no-self-referencing-custom-properties */
   --font-sans: var(--font-sans);
-
-  --animate-collapsible-open: collapsible-open 250ms cubic-bezier(0.32, 0.72, 0, 1);
-  --animate-collapsible-close: collapsible-close 200ms cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 @layer base {
@@ -49,33 +46,3 @@
     ;
   }
 }
-
-/* eslint-disable css/no-invalid-properties */
-@keyframes collapsible-open {
-  from {
-    block-size: 0;
-    opacity: 0;
-  }
-
-  to {
-    block-size: var(--reka-collapsible-content-height);
-    opacity: 1;
-  }
-}
-
-@keyframes collapsible-close {
-  from {
-    block-size: var(--reka-collapsible-content-height);
-    opacity: 1;
-  }
-
-  60% {
-    opacity: 0;
-  }
-
-  to {
-    block-size: 0;
-    opacity: 0;
-  }
-}
-/* eslint-enable css/no-invalid-properties */

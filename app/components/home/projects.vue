@@ -4,27 +4,29 @@ import { projects } from '~/data/projects'
 
 <template>
   <BaseSection title="Projects">
-    <BaseCollapsibleList
-      v-slot="{ item }"
-      :items="projects"
-    >
-      <NuxtLink
-        :to="item.url"
-        target="_blank"
-        class="
-          text-sm
-
-          hover:*:underline
-        "
+    <ul class="flex flex-col gap-5">
+      <li
+        v-for="item in projects"
+        :key="item.id"
       >
-        <h3>
-          {{ item.title }}
-        </h3>
+        <NuxtLink
+          :to="item.url"
+          target="_blank"
+          class="
+            text-sm
 
-        <p class="text-muted-foreground">
-          {{ item.description }}
-        </p>
-      </NuxtLink>
-    </BaseCollapsibleList>
+            hover:*:underline
+          "
+        >
+          <h3>
+            {{ item.title }}
+          </h3>
+
+          <p class="text-muted-foreground">
+            {{ item.description }}
+          </p>
+        </NuxtLink>
+      </li>
+    </ul>
   </BaseSection>
 </template>
