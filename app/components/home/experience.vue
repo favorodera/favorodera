@@ -36,12 +36,27 @@ import { experience } from '~/data/experience'
             text-muted-foreground inline-full
           "
         >
-          <span>
+          <BaseButton
+            v-if="item.url"
+            as-child
+            variant="text"
+          >
+            <NuxtLink
+              external
+              :to="item.url"
+              target="_blank"
+              rel="noopener"
+            >
+              {{ item.company }}
+            </NuxtLink>
+          </BaseButton>
+
+          <span v-else>
             {{ item.company }}
           </span>
 
           <span class="tabular-nums">
-            {{ item.from }} {{ item?.to ?`- ${item.to}`:'' }}
+            {{ item.from }} - {{ item.to ?? 'Present' }}
           </span>
         </div>
       </article>

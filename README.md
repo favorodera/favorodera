@@ -1,5 +1,5 @@
-Frontend engineer building type-safe interfaces and developer tools with Vue, Nuxt and TypeScript.
+Frontend engineer specializing in Vue, Nuxt and TypeScript. I build type-safe interfaces, component systems and developer tools.
 
-Currently maintaining [NotForm](https://github.com/favorodera/notform), headless form management for Vue and Nuxt.
+Creator of [NotForm](https://github.com/favorodera/notform), a headless form library for Vue and Nuxt.
 
 [favorodera.dev](https://favorodera.dev)

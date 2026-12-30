@@ -4,9 +4,17 @@ type Experience = {
   id: string
   role: string
   to?: string
+  url?: string
 }
 
 export const experience: Experience[] = [
+  {
+    company: 'His Glory Schools (HGS)',
+    from: '2026',
+    id: 'hgs',
+    role: 'Frontend Engineer',
+    url: 'https://hisgloryschools.com',
+  },
   {
     company: 'Open Source',
     from: '2025',
