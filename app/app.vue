@@ -16,7 +16,7 @@ useSeoMeta({
   twitterSite: '@favorodera',
 })
 
-defineOgImage('Image.takumi', [
+defineOgImage('Profile', [
   { key: 'og' },
   { height: 800, key: 'whatsapp', width: 800 },
 ])

@@ -1,0 +1,13 @@
+/*
+ * The styles, in the order they load:
+ *   tokens.css  every colour and font, light and dark: change a value there
+ *   theme.css   gives the tokens their Tailwind names (`bg-muted`, `font-sans`)
+ *   base.css    plain HTML: the page
+ */
+@import "tailwindcss";
+
+@import "./tokens.css";
+@import "./theme.css";
+@import "./base.css";
+
+@custom-variant dark (&:is(.dark *));

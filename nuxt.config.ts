@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     classSuffix: '',
   },
   compatibilityDate: '2026-06-21',
-  css: [ '~/assets/tailwind.css' ],
+  css: [ '~/assets/css/main.css' ],
   devtools: { enabled: true },
   eslint: {
     config: {

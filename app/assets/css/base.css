@@ -1,0 +1,9 @@
+@layer base {
+  body {
+    @apply
+      bg-background text-foreground antialiased
+
+      selection:bg-foreground selection:text-background
+    ;
+  }
+}
