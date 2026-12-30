@@ -6,18 +6,14 @@ import { experience } from '~/data/experience'
   <BaseSection title="Experience">
     <template #action>
       <BaseButton
-        as-child
+        external
+        to="/resume"
+        target="_blank"
+        rel="noopener"
         variant="text"
         class="text-[10px] tracking-widest uppercase"
       >
-        <NuxtLink
-          external
-          to="/resume"
-          target="_blank"
-          rel="noopener"
-        >
-          View resume
-        </NuxtLink>
+        View resume
       </BaseButton>
     </template>
 
@@ -39,17 +35,13 @@ import { experience } from '~/data/experience'
           >
             <BaseButton
               v-if="item.url"
-              as-child
+              external
+              :to="item.url"
+              target="_blank"
+              rel="noopener"
               variant="text"
             >
-              <NuxtLink
-                external
-                :to="item.url"
-                target="_blank"
-                rel="noopener"
-              >
-                {{ item.company }}
-              </NuxtLink>
+              {{ item.company }}
             </BaseButton>
 
             <span v-else>

@@ -47,17 +47,13 @@ function isWebLink(href: string) {
 
         <BaseButton
           v-else
+          :external="isWebLink(segment.href)"
+          :to="segment.href"
+          :target="isWebLink(segment.href) ? '_blank' : undefined"
+          rel="noopener"
           variant="text"
-          as-child
         >
-          <NuxtLink
-            :external="isWebLink(segment.href)"
-            :to="segment.href"
-            :target="isWebLink(segment.href) ? '_blank' : undefined"
-            rel="noopener"
-          >
-            {{ segment.label }}
-          </NuxtLink>
+          {{ segment.label }}
         </BaseButton>
       </template>
     </p>

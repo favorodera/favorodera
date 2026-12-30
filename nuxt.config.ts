@@ -39,7 +39,6 @@ export default defineNuxtConfig({
     '@nuxt/image',
 
     '@nuxtjs/color-mode',
-    'reka-ui/nuxt',
 
     '@nuxtjs/seo',
     '@vercel/analytics',

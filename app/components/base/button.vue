@@ -1,18 +1,21 @@
 <script setup lang="ts">
-import type { PrimitiveProps } from 'reka-ui'
 import { tv } from 'tailwind-variants'
 import { type HTMLAttributes, normalizeClass } from 'vue'
+import { NuxtLink } from '#components'
 
 defineSlots<{ default?: () => void }>()
 
-const props = withDefaults(defineProps<PrimitiveProps & {
+const props = withDefaults(defineProps<{
   class?: HTMLAttributes['class']
   iconOnly?: boolean
+
+  /** Where it goes. With it, the button is a link. */
+  to?: string
   variant?: 'outline' | 'text'
 }>(), {
-  as: 'button',
   class: undefined,
   iconOnly: false,
+  to: undefined,
   variant: 'outline',
 })
 
@@ -46,12 +49,12 @@ const button = tv({
 </script>
 
 <template>
-  <Primitive
-    :as="props.as"
-    :as-child="props.asChild"
+  <component
+    :is="props.to ? NuxtLink : 'button'"
+    :to="props.to"
     :data-icon-only="props.iconOnly"
     :class="button({ class: normalizeClass(props.class), variant: props.variant })"
   >
     <slot />
-  </Primitive>
+  </component>
 </template>
