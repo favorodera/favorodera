@@ -4,7 +4,7 @@ import withNuxt from './.nuxt/eslint.config.mjs'
 const config = defineConfig({
   tailwind: {
     settings: {
-      entryPoint: 'app/assets/tailwind.css',
+      entryPoint: 'app/assets/css/main.css',
     },
   },
   vitest: false,

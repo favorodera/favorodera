@@ -18,9 +18,9 @@ function toggleTheme() {
       :aria-label="label"
       @click="toggleTheme"
     >
-      <IconsSun v-if="isDark" />
+      <SiteSunIcon v-if="isDark" />
 
-      <IconsMoon v-else />
+      <SiteMoonIcon v-else />
     </BaseButton>
 
     <template #placeholder>

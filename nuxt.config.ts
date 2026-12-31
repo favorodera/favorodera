@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     classSuffix: '',
   },
   compatibilityDate: '2026-06-21',
-  css: [ '~/assets/tailwind.css' ],
+  css: [ '~/assets/css/main.css' ],
   devtools: { enabled: true },
   eslint: {
     config: {
@@ -39,7 +39,6 @@ export default defineNuxtConfig({
     '@nuxt/image',
 
     '@nuxtjs/color-mode',
-    'reka-ui/nuxt',
 
     '@nuxtjs/seo',
     '@vercel/analytics',

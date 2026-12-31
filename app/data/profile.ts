@@ -1,5 +1,5 @@
 export const profile = {
-  availability: 'Open to frontend roles and collaborations.',
+  availability: 'Open to frontend engineering roles and open-source collaborations.',
   avatar: '/avatar.png',
   email: 'hello@favorodera.dev',
   initials: 'FE',

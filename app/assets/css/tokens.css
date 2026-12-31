@@ -1,0 +1,21 @@
+:root {
+  --background: oklch(0.9900 0 0);
+  --foreground: oklch(0 0 0);
+
+  --muted: oklch(0.9700 0 0);
+  --muted-foreground: oklch(0.4400 0 0);
+
+  --border: oklch(0.9200 0 0);
+
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark {
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+
+  --muted: oklch(0.2300 0 0);
+  --muted-foreground: oklch(0.7200 0 0);
+
+  --border: oklch(0.2600 0 0);
+}
